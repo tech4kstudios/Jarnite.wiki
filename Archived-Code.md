@@ -2,10 +2,10 @@
 
 1. [geolocation(v1).java](https://github.com/tech4kstudios/Jarnite/wiki/Archived-Code#geolocationv1java)
 2. [commands.java](https://github.com/tech4kstudios/Jarnite/wiki/Archived-Code#commandsjava)
-3. [JarniteBattleGrounds.java](https://github.com/tech4kstudios/Jarnite/wiki/Archived-Code#JarniteBattleGroundsjava)
-4. inventory.java
-5. Progress Bars (load_mv_sneak.java, load_mv_walk.java, load_mv_sprint.java, load_mv_drive.java)
-6. geolocation(v2).java
+3. [JarniteBattleGrounds.java](https://github.com/tech4kstudios/Jarnite/wiki/Archived-Code#jarnitebattlegroundsjava)
+4. [inventory.java](https://github.com/tech4kstudios/Jarnite/wiki/Archived-Code#inventoryjava)
+5. [Progress Bars](https://github.com/tech4kstudios/Jarnite/wiki/Archived-Code#progress-bars) (load_mv_sneak.java, load_mv_walk.java, load_mv_sprint.java, load_mv_drive.java)
+6. [geolocation(v2).java](https://github.com/tech4kstudios/Jarnite/wiki/Archived-Code#geolocationv2java)
 
 ## geolocation(v1).java
 ````
