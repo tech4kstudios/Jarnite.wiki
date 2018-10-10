@@ -1,6 +1,6 @@
 # Archived Code Table of Contents
 
-1. geolocation(v1).java
+1. [geolocation(v1).java](#geolocation(v1).java)
 2. commands.java
 3. JarniteBattleGrounds.java
 4. inventory.java
