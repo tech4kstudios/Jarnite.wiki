@@ -1,8 +1,8 @@
 # Archived Code Table of Contents
 
-1. [geolocation(v1).java](##geolocation(v1).java)
-2. [commands.java](##commands.java)
-3. JarniteBattleGrounds.java
+1. [geolocation(v1).java](https://github.com/tech4kstudios/Jarnite/wiki/Archived-Code#geolocationv1java)
+2. [commands.java](https://github.com/tech4kstudios/Jarnite/wiki/Archived-Code#commandsjava)
+3. [JarniteBattleGrounds.java](https://github.com/tech4kstudios/Jarnite/wiki/Archived-Code#JarniteBattleGroundsjava)
 4. inventory.java
 5. Progress Bars (load_mv_sneak.java, load_mv_walk.java, load_mv_sprint.java, load_mv_drive.java)
 6. geolocation(v2).java
